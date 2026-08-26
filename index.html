@@ -156,7 +156,7 @@
       <a href="#how">How it works</a>
       <a href="#lineage">Lineage</a>
       <a href="https://github.com/AIWander/AI-Hands">GitHub</a>
-      <a class="cta" href="#install">Installer status</a>
+      <a class="cta" href="#install">Download</a>
       <button class="themebtn" id="themebtn" title="Toggle theme" aria-label="Toggle theme">&#9788;</button>
     </div>
   </nav>
@@ -169,10 +169,10 @@
         desktop automation, vision, and OCR - so the model can operate the interface and
         <em>verify what actually happened</em>. Bring your own AI.</p>
       <div class="ctas">
-        <a class="btn primary" href="#install">Installer status</a>
+        <a class="btn primary" href="#install">Download for Windows</a>
         <a class="btn ghost" href="#route">See how it routes</a>
       </div>
-      <p class="heronote">Works with Claude Code, Codex, Grok Build - anything that speaks stdio MCP. Signed installer coming soon.</p>
+      <p class="heronote">Works with Claude Code, Codex, Grok Build - anything that speaks stdio MCP. Portable executable, no installer required.</p>
     </div>
     <div class="win" aria-label="Illustration of an AI-Hands session">
       <div class="titlebar">
@@ -265,17 +265,26 @@
 
   <section id="install">
     <p class="eyebrow">Install</p>
-    <h2>Free, open source, signed - installer coming soon.</h2>
-    <p class="lede">The signed Windows installer is not published yet, so there is nothing to download from this page today.
-      The source is public now, and this page will link the installer by exact version once its final check passes.
+    <h2>Free, open source, signed - download the portable binary.</h2>
+    <p class="lede">AI-Hands ships as a single portable executable. Download it, drop it anywhere, and point your MCP
+      client at it - no elevation, no Program Files, nothing written outside the folder you choose.
+      The one-click installer is still in final checks and is not published yet; the portable build below is
+      the current release and is what most people use.
       Bring your own AI - AI-Hands never asks for a model key.</p>
+    <div class="ctas" style="margin:22px 0 6px">
+      <a class="btn primary" href="https://github.com/AIWander/AI-Hands/releases/download/v1.0.1/hands-v1.0.1-x64.exe">Download for Windows x64</a>
+      <a class="btn primary" href="https://github.com/AIWander/AI-Hands/releases/download/v1.0.1/hands-v1.0.1-aarch64.exe">Download for Windows ARM64</a>
+    </div>
+    <p class="heronote" style="margin:0 0 8px">Version 1.0.1, released 2026-05-16. Portable executable, no installer required.
+      <a href="https://github.com/AIWander/AI-Hands/releases/tag/v1.0.1">Release notes and checksums</a>.
+      A successor build is in progress and is not published yet.</p>
     <div class="install">
       <div class="code-block">
         <div class="cl">Add to your MCP client (example)</div>
 <pre>{
   "mcpServers": {
     "hands": {
-      "command": "C:\\Program Files\\AIWander\\hands.exe",
+      "command": "C:\\Tools\\AIWander\\hands-v1.0.1-x64.exe",
       "args": [],
       "env": {}
     }
@@ -284,13 +293,13 @@
       </div>
       <div class="guarantees">
         <div><b>Local-first</b>Runs on your machine. Your data, files, and screen never transit our servers.</div>
-        <div><b>Signed</b>Every binary and installer we publish is Authenticode-signed, and we never ship an unsigned download. The current installer has not been published yet.</div>
+        <div><b>Signed</b>Every binary we publish is Authenticode-signed, and we never ship an unsigned download. The portable build above is signed; the one-click installer is not published yet.</div>
         <div><b>Bring your own AI</b>Works with any stdio MCP client. We never bill for tokens or hold a model key.</div>
         <div><b>120+ tools</b>Browser, Windows UI automation, vision, and OCR - one server.</div>
       </div>
     </div>
     <div class="ctas" style="margin-top:26px">
-      <a class="btn primary" href="https://github.com/AIWander/AI-Hands">Get AI-Hands on GitHub</a>
+      <a class="btn primary" href="https://github.com/AIWander/AI-Hands">Source on GitHub</a>
       <a class="btn ghost" href="https://github.com/AIWander/AI-Hands">Read the docs</a>
     </div>
   </section>
