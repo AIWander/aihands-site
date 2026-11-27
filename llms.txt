@@ -1,19 +1,11 @@
 # AI-Hands
 
-> A free, open-source, Windows-native MCP server giving any AI browser control, native desktop automation, vision, and OCR, so a model can operate an interface and verify what actually happened.
+> A Windows-native MCP server giving any AI browser control, native desktop automation, vision, and OCR, so a model can operate an interface and verify what actually happened.
 
 - Publisher: AIWander
 - Platform: Windows x64 and ARM64
-- Current release: v1.0.1, released 2026-05-16, portable executable. The one-click installer is not published yet.
+- Status: private preview. Request access at https://aihands.ai/preview.html
 - Pricing: not published
-
-## Download
-- [Windows x64 portable](https://github.com/AIWander/AI-Hands/releases/download/v1.0.1/hands-v1.0.1-x64.exe)
-- [Windows ARM64 portable](https://github.com/AIWander/AI-Hands/releases/download/v1.0.1/hands-v1.0.1-aarch64.exe)
-- [Release notes and checksums](https://github.com/AIWander/AI-Hands/releases/tag/v1.0.1)
-
-## Source
-- [GitHub](https://github.com/AIWander/AI-Hands)
 
 ## Notes
 - Runs locally. Data, files, and screen do not transit AIWander servers.
